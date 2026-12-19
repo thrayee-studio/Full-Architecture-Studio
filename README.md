@@ -1,6 +1,6 @@
 # Thrayee Studio
 
-Static, responsive website for Thrayee Studio, built with HTML, CSS, and vanilla JavaScript. The project is prepared for Vercel at **https://thrayee-studio.vercel.app/**.
+Static, responsive website for Thrayee Studio, built with HTML, CSS, and vanilla JavaScript. The project is prepared for Vercel at **https://thrayee-studio.vercel.app/***.
 
 ## Pages
 
